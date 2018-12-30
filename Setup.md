@@ -4,14 +4,14 @@ This guide will get you up and running with Paper Machete (PM) on a fresh Ubuntu
 ## General
 ### Software Requirements
 (See Ubuntu commands [below](#ubuntu-linux-1804))
-- [Binary Ninja](https://binary.ninja/) commercial license (required for Python API)
-- python2.7 (required for Binary Ninja API)
+- [Binary Ninja](https://binary.ninja/) (commercial license required for Python API; otherwise, [use pm_analysis.py as a plugin](https://github.com/cetfor/PaperMachete/wiki/Binary-Ninja-Personal))
 - [Grakn Core](https://grakn.ai/)
+- python2.7 (required for updating old versions of Binary Ninja)
+- python3 (required for Binary Ninja API and Grakn driver)
 - Java JRE 8 (Grakn is highly dependent on Java JRE 8, other JRE versions will not work)
-- python3 (required for Grakn Python driver)
 
 ### Hardware Requirements
-We have deployed PM on everything from a Linux VM with 2GB RAM and 1 core, all the way up to a bare metal 2x Intel Xeon E5-2697v4 with 1TB RAM and 72 total cores. Our goal is to keep PM usable for individual researchers on a modern laptop, all the way up to organizations that have large compute resources. You will earn reduced analysis and migration time with increased computing power. Grakn can run on default Java settings (heap of 768MB, 1GB machine) if the graph is small enough. Recommended production settings are at least 4GB machine with 3GB heap. (To change the heap, see "Performance Tweaks" [below](#performance-tweaks).) If you do not have at least 4GB of RAM to devote to PM, we *highly recommend* you do not analyze entire binaries! Instead, we suggest you analyze a few functions of interest within the target binary. Both `pmanalyze.py` and `paper_machete.py` allow you to specify a list of functions to analyze. This will make your graph much smaller and require less overhead from Grakn.
+We have deployed PM on everything from a Linux VM with 2GB RAM and 1 core, all the way up to a bare metal 2x Intel Xeon E5-2697v4 with 1TB RAM and 72 total cores. Our goal is to keep PM usable for individual researchers on a modern laptop, all the way up to organizations that have large compute resources. You will earn reduced analysis and migration time with increased computing power. Grakn can run on default Java settings (heap of 768MB, 1GB machine) if the graph is small enough. Recommended production settings are at least 4GB machine with 3GB heap. (To change the heap, see "Performance Tweaks" [below](#performance-tweaks).) If you do not have at least 4GB of RAM to devote to PM, we *highly recommend* you do not analyze entire binaries! Instead, we suggest you analyze a few functions of interest within the target binary. Both `pm_analysis.py` and `paper_machete.py` allow you to specify a list of functions to analyze. This will make your graph much smaller and require less overhead from Grakn.
 
 ## Ubuntu Linux 18.04
 ### Install prerequisites

@@ -1,6 +1,5 @@
-# Getting Started
-+ [Setup Guide](https://github.com/cetfor/PaperMachete/wiki/Setup)
-+ [Graql Crash Course](https://github.com/cetfor/PaperMachete/wiki/Graql-Crash-Course)
-
-# Results & Performance
-+ [CGC Coverage](https://github.com/cetfor/PaperMachete/wiki/CGC-Vulnerability-Identification-Progress)
+- [Home Q&A](https://github.com/cetfor/PaperMachete/wiki)
+- [Setup](https://github.com/cetfor/PaperMachete/wiki/Setup)
+- [DerbyCon talk](http://www.irongeek.com/i.php?page=videos/derbycon7/t116-aiding-static-analysis-discovering-vulnerabilities-in-binary-targets-through-knowledge-graph-inferences-john-toterhi)
+- [Writing `queries/`](https://github.com/cetfor/PaperMachete/wiki/Graql-Crash-Course)
+- [CGC Coverage](https://github.com/cetfor/PaperMachete/wiki/CGC-Coverage)
